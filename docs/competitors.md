@@ -1,7 +1,7 @@
 # Other Java libraries for the Bikram Sambat calendar
 
 Checked 2026-11-03 against Maven Central, deps.dev, JitPack and the repositories, using the selection
-rules of [`shared/spec/BENCHMARK.md`](../shared/spec/BENCHMARK.md) section 7. Usage is the deps.dev
+rules of the hub's [benchmark protocol](../shared/spec/BENCHMARK.md), section 7. Usage is the deps.dev
 dependent count for the selected version, read on 2026-11-03. The maturity bar is: a first release
 at least 12 months before 2026-11-03, a release or commit in the last 36 months, a licence, not
 archived or deprecated, a build on the current toolchain, and at least one dependent.
