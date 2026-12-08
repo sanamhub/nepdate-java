@@ -45,7 +45,7 @@ jobs:
       # a compileJava FROM-CACHE leaves the analyser with no code, so the cache is off for this build.
       - name: Build the two modules for the analyser
         run: ./gradlew --console=plain --no-build-cache :nepdate-java:compileJava :nepdate-java-patro:compileJava
-      - uses: github/codeql-action/analyze@33d7b85da1a04171e211befe2c739303b9a4c066 # v4.39.3
+      - uses: github/codeql-action/analyze@1bd86f2fdb4b86187fa4059f16f31a3202acc9ea # v4.39.4
         with:
           category: /language:java
 
@@ -63,6 +63,6 @@ jobs:
       - uses: github/codeql-action/init@33d7b85da1a04171e211befe2c739303b9a4c066 # v4.39.3
         with:
           languages: actions
-      - uses: github/codeql-action/analyze@33d7b85da1a04171e211befe2c739303b9a4c066 # v4.39.3
+      - uses: github/codeql-action/analyze@1bd86f2fdb4b86187fa4059f16f31a3202acc9ea # v4.39.4
         with:
           category: /language:actions
