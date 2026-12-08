@@ -1,7 +1,7 @@
 # Benchmarks
 
 Time and allocation of the Java port on operations B1 to B8 of
-[`shared/spec/BENCHMARK.md`](../shared/spec/BENCHMARK.md), measured with JMH 1.37 through the
+the hub's [benchmark protocol](../shared/spec/BENCHMARK.md), measured with JMH 1.37 through the
 [`:benchmarks`](../benchmarks/) module. The Kotlin column is the published
 `io.github.sanamhub:nepdate:0.1.0-rc.1` and `nepdate-patro:0.1.0-rc.1`, called from Java in the same
 JVM and the same run. The competitor is

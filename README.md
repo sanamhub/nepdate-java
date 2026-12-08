@@ -6,8 +6,8 @@
 
 <p align="center">
   <a href="https://github.com/sanamhub/nepdate-java/actions/workflows/ci.yml"><img src="https://github.com/sanamhub/nepdate-java/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://central.sonatype.com/artifact/io.github.sanamhub/nepdate-java"><img src="https://img.shields.io/maven-central/v/io.github.sanamhub/nepdate-java?include_prereleases&label=nepdate-java&logo=apachemaven" alt="nepdate-java on Maven Central"></a>
-  <a href="https://central.sonatype.com/artifact/io.github.sanamhub/nepdate-java-patro"><img src="https://img.shields.io/maven-central/v/io.github.sanamhub/nepdate-java-patro?include_prereleases&label=nepdate-java-patro&logo=apachemaven" alt="nepdate-java-patro on Maven Central"></a>
+  <a href="https://central.sonatype.com/artifact/io.github.sanamhub/nepdate-java"><img src="https://img.shields.io/maven-central/v/io.github.sanamhub/nepdate-java?label=nepdate-java&logo=apachemaven" alt="nepdate-java on Maven Central"></a>
+  <a href="https://central.sonatype.com/artifact/io.github.sanamhub/nepdate-java-patro"><img src="https://img.shields.io/maven-central/v/io.github.sanamhub/nepdate-java-patro?label=nepdate-java-patro&logo=apachemaven" alt="nepdate-java-patro on Maven Central"></a>
   <img src="https://img.shields.io/badge/Java-17%2B-orange?logo=openjdk&logoColor=white" alt="Java 17 or newer">
   <a href="https://github.com/sanamhub/nepdate-java/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT"></a>
 </p>
@@ -18,7 +18,7 @@ Part of the NepDate family: the shared data and specification live in the hub
 [`sanamhub/nepdate`](https://github.com/sanamhub/nepdate); the C# original is
 [NepDate](https://github.com/RajuPrasai/NepDate).
 
-The API is listed in [docs/API.md](https://github.com/sanamhub/nepdate-java/blob/main/docs/API.md) and is stable from 1.0 ([ADR-0009](https://github.com/sanamhub/nepdate/blob/main/docs/adr/0009-what-1.0-promises.md)). Tithi, public holidays and events are informational, not an official calendar.
+The API is listed in [docs/API.md](https://github.com/sanamhub/nepdate-java/blob/main/docs/API.md) and is stable from 1.0. Tithi, public holidays and events are informational, not an official calendar.
 
 Two artifacts, released together with the same version and one tag:
 
@@ -287,7 +287,7 @@ Android versions without `java.time`; the Kotlin port covers those.
 Calendar data and the specification come from the hub
 [`sanamhub/nepdate`](https://github.com/sanamhub/nepdate), which imported them from C# NepDate. The
 tables are generated from `shared/data` by `:codegen`, and `:codegen:checkTables` fails when a
-generated table is stale. Tests load every shared vector: the golden date, arithmetic, formatting,
+generated table is stale. Tests load every shared vector: the C# date answers, arithmetic, formatting,
 parsing, range and serialization files, plus the month boundaries, year lengths and patro counts.
 The CI run also checks every code sample in this file and in `docs/API.md`. Tithi, holiday and event
 data is informational, not an official calendar.
@@ -312,7 +312,7 @@ same run, are in [docs/benchmarks.md](https://github.com/sanamhub/nepdate-java/b
 
 The same calendar, with the same answers, for [C#](https://github.com/RajuPrasai/NepDate), [TypeScript](https://github.com/sanamhub/nepdate-typescript), [Python](https://github.com/sanamhub/nepdate-python), [PHP](https://github.com/sanamhub/nepdate-php), [Dart](https://github.com/sanamhub/nepdate-dart), [Kotlin](https://github.com/sanamhub/nepdate-kotlin), [Go](https://github.com/sanamhub/nepdate-go), [Swift](https://github.com/sanamhub/nepdate-swift), [C++](https://github.com/sanamhub/nepdate-cpp), [C](https://github.com/sanamhub/nepdate-c), [Rust](https://github.com/sanamhub/nepdate-rust), [Ruby](https://github.com/sanamhub/nepdate-ruby), [Zig](https://github.com/sanamhub/nepdate-zig). Every library is listed at [nepdate.com](https://nepdate.com/).
 
-For people rather than code: [MitiBar](https://nepdate.com/mitibar/) puts today's date on the Windows, macOS and Linux desktop, [patro.nepdate.com](https://patro.nepdate.com/) is the calendar on the web, and NepDate for Android and iOS is coming soon.
+For people rather than code: [MitiBar](https://nepdate.com/mitibar/) puts today's date on the Windows, macOS and Linux desktop, [patro.nepdate.com](https://patro.nepdate.com/) is the calendar on the web, and the [nepdate command-line tool](https://nepdate.com/cli/) and NepDate for Android and iOS are coming soon.
 <!-- family:end -->
 
 ## Contributing

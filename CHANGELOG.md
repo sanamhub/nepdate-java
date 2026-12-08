@@ -3,8 +3,7 @@
 All notable changes are listed here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project follows
 [Semantic Versioning](https://semver.org/). Every NepDate SDK shares one `MAJOR.MINOR` line, so this
-repository joins at `1.0.0-rc.1` with the other ports
-([hub ADR-0007](https://github.com/sanamhub/nepdate/blob/main/docs/adr/0007-one-version-line-for-every-sdk.md)).
+repository joins at `1.0.0-rc.1` with the other ports.
 
 ## [Unreleased]
 
@@ -18,7 +17,7 @@ repository joins at `1.0.0-rc.1` with the other ports
 
 ## [1.0.0-rc.1] - 2026-11-04
 
-The API is stable from 1.0 (hub ADR-0009). This is the first release of the Java port.
+The API is stable from 1.0. This is the first release of the Java port.
 
 ### Added
 
@@ -43,6 +42,6 @@ The API is stable from 1.0 (hub ADR-0009). This is the first release of the Java
   API reference whose Java samples compile, run and are checked against their printed output in CI.
 - A JMH benchmark of B1 to B8 against the published Kotlin artifact, the Maven Central competitor
   and the C# baseline, with the evidence in `docs/competitors.md`.
-- CI on Linux, macOS and Windows over Java 17, 21 and 25, the hub's shared-check, CodeQL, Scorecard,
+- CI on Linux, macOS and Windows over Java 17, 21 and 25, a check that the shared data is current, CodeQL, Scorecard,
   dependency review, a scheduled mutation run, and the release and verify-published workflows.
 
