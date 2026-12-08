@@ -6,8 +6,8 @@
 
 <p align="center">
   <a href="https://github.com/sanamhub/nepdate-java/actions/workflows/ci.yml"><img src="https://github.com/sanamhub/nepdate-java/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://central.sonatype.com/artifact/io.github.sanamhub/nepdate-java"><img src="https://img.shields.io/maven-central/v/io.github.sanamhub/nepdate-java?include_prereleases&label=nepdate-java&logo=apachemaven" alt="nepdate-java on Maven Central"></a>
-  <a href="https://central.sonatype.com/artifact/io.github.sanamhub/nepdate-java-patro"><img src="https://img.shields.io/maven-central/v/io.github.sanamhub/nepdate-java-patro?include_prereleases&label=nepdate-java-patro&logo=apachemaven" alt="nepdate-java-patro on Maven Central"></a>
+  <a href="https://central.sonatype.com/artifact/io.github.sanamhub/nepdate-java"><img src="https://img.shields.io/maven-central/v/io.github.sanamhub/nepdate-java?label=nepdate-java&logo=apachemaven" alt="nepdate-java on Maven Central"></a>
+  <a href="https://central.sonatype.com/artifact/io.github.sanamhub/nepdate-java-patro"><img src="https://img.shields.io/maven-central/v/io.github.sanamhub/nepdate-java-patro?label=nepdate-java-patro&logo=apachemaven" alt="nepdate-java-patro on Maven Central"></a>
   <img src="https://img.shields.io/badge/Java-17%2B-orange?logo=openjdk&logoColor=white" alt="Java 17 or newer">
   <a href="https://github.com/sanamhub/nepdate-java/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT"></a>
 </p>
