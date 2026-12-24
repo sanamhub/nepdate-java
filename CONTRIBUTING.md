@@ -14,7 +14,7 @@ answers.
 
 ## Setup
 
-You need a JDK 17 or newer. The Gradle wrapper downloads Gradle 9.6.0; a newer JDK can be selected
+You need a JDK 17 or newer. The Gradle wrapper downloads the Gradle version it pins; a newer JDK can be selected
 with `-PnepdateToolchain=21` or `-PnepdateToolchain=25`, and the toolchain resolver downloads it if
 needed.
 
